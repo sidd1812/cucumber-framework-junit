@@ -1,0 +1,4 @@
+# Created at 2025-10-21T10:40:14.129
+Boot Manifest-JAR contains absolute paths in classpath 'D:\Software\CucumberFrameworkJunit\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+
